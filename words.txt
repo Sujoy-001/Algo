@@ -1,0 +1,22 @@
+algorithm: a step-by-step procedure for solving a problem
+array: a list of items stored one after another in memory
+binary: made of two parts, or based on two values
+branch: a link from a node to one of its children
+child: a node directly below another node
+dictionary: a collection of words and their meanings
+edge: a connection between two nodes
+graph: nodes connected by edges
+heap: a tree where every parent is bigger (or smaller) than its children
+height: the number of levels in a tree
+insert: to put a new item into a structure
+key: the value used to compare and find a node
+leaf: a node with no children
+node: one item in a tree or graph
+parent: a node directly above another node
+queue: first in, first out
+root: the top node of a tree
+search: to look for an item
+stack: last in, first out
+successor: the next larger key in sorted order
+tree: a structure made of nodes with a root and children
+traversal: visiting every node in some order
